@@ -72,7 +72,7 @@ Desenvolvedor Backend focado na construção de APIs RESTful assíncronas, arqui
   <a href="https://www.linkedin.com/in/yago-jardim">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:yagojardim.dev@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yagojardim.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="http://lattes.cnpq.br/8636669585738781">
